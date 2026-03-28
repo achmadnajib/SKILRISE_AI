@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard - SkillRise AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-orbs">
+  <div class="dashboard-layout">
+    <aside class="sidebar glassy">
+      <div class="brand brand-side"><div class="brand-icon">✦</div><div><h1>SkillRise AI</h1><p>Growth dashboard</p></div></div>
+      <nav class="side-nav"></nav>
+    </aside>
+    <main class="main-area">
+      <section class="hero-strip glassy">
+        <div>
+          <p class="mini-badge">Dashboard Utama</p>
+          <h2 id="dashGreeting">Halo</h2>
+          <p id="dashSubtitle"></p>
+        </div>
+        <button class="primary-btn pop-btn" id="claimDailyBtn">Claim Bonus Harian</button>
+      </section>
+
+      <section class="stats-grid">
+        <article class="stat-card glassy pop-card"><span>Level</span><h3 id="levelText">Starter</h3><p id="xpText">0 XP</p></article>
+        <article class="stat-card glassy pop-card"><span>Streak</span><h3 id="streakText">0 Hari</h3><p>Konsisten belajar</p></article>
+        <article class="stat-card glassy pop-card"><span>Reward Points</span><h3 id="pointsText">0</h3><p>Hasil dari progres</p></article>
+        <article class="stat-card glassy pop-card"><span>Ready to Earn</span><h3 id="earnText">0%</h3><p>Berdasarkan skill + portofolio</p></article>
+      </section>
+
+      <section class="dashboard-grid">
+        <article class="content-card glassy">
+          <div class="section-head"><h3>Misi Aktif</h3><span id="missionProgressText"></span></div>
+          <div id="todayMissionPreview"></div>
+        </article>
+        <article class="content-card glassy">
+          <div class="section-head"><h3>Progress Skill</h3></div>
+          <div id="skillProgressList"></div>
+        </article>
+      </section>
+
+      <section class="dashboard-grid">
+        <article class="content-card glassy">
+          <div class="section-head"><h3>Roadmap AI</h3></div>
+          <div id="roadmapList" class="roadmap-list"></div>
+          <div class="divider"></div>
+          <div class="meter-block"><div class="meter-head"><span>Progress misi</span><strong id="missionProgressText2"></strong></div><div class="meter"><i id="missionMeter" style="width:0%"></i></div></div>
+        </article>
+        <article class="content-card glassy">
+          <div class="section-head"><h3>Target Penghasilan</h3></div>
+          <div class="income-focus-card">
+            <div class="income-row"><span>Target</span><strong id="incomeTargetText"></strong></div>
+            <div class="income-row"><span>Sudah tercatat</span><strong id="incomeNowText"></strong></div>
+            <div class="meter-block"><div class="meter-head"><span>Progress target</span><strong id="incomeProgressText"></strong></div><div class="meter"><i id="incomeMeter" style="width:0%"></i></div></div>
+          </div>
+          <div class="divider"></div>
+          <div class="section-head"><h3>Pesan AI Mentor</h3></div>
+          <div class="mentor-box" id="mentorBox"></div>
+        </article>
+      </section>
+
+      <section class="content-card glassy">
+        <div class="section-head"><h3>Ngobrol dengan AI</h3><div class="quick-chat-wrap"><button class="chip" data-quick-chat="Aku bingung mulai dari mana">Aku bingung</button><button class="chip" data-quick-chat="Bagaimana cara cepat dapat penghasilan pertama?">Cara dapat income</button><button class="chip" data-quick-chat="Apa fokus misi hari ini?">Fokus misi</button></div></div>
+        <div id="chatMessages" class="chat-wrap"></div>
+        <form id="aiChatForm" class="ai-chat-form">
+          <input id="aiMessage" type="text" placeholder="Tanya AI tentang misi, penghasilan, atau minta masukan..." />
+          <button class="primary-btn" type="submit">Kirim</button>
+        </form>
+      </section>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

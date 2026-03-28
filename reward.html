@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reward Center - SkillRise AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-orbs">
+  <div class="dashboard-layout">
+    <aside class="sidebar glassy">
+      <div class="brand brand-side"><div class="brand-icon">✦</div><div><h1>SkillRise AI</h1><p>Reward center</p></div></div>
+      <nav class="side-nav"></nav>
+    </aside>
+    <main class="main-area">
+      <section class="page-head glassy"><div><p class="mini-badge">Reward Vault</p><h2>Reward & Jalur Penghasilan</h2><p>Di sini AI membuka bonus dan langkah monetisasi berdasarkan progresmu.</p></div></section>
+      <section class="stats-grid three">
+        <article class="stat-card glassy pop-card"><span>Total Poin</span><h3 id="rewardPoints">0</h3><p>Terkumpul dari misi</p></article>
+        <article class="stat-card glassy pop-card"><span>Badge</span><h3 id="badgeCount">0</h3><p>Pencapaian aktif</p></article>
+        <article class="stat-card glassy pop-card"><span>Unlock</span><h3 id="unlockCount">0</h3><p>Bonus tersedia</p></article>
+      </section>
+      <section class="dashboard-grid">
+        <article class="content-card glassy"><div class="section-head"><h3>Badge Aktif</h3></div><div id="badgeList" class="badge-grid"></div></article>
+        <article class="content-card glassy"><div class="section-head"><h3>Bonus Terbuka</h3></div><div id="unlockList"></div></article>
+      </section>
+      <section class="content-card glassy"><div class="section-head"><h3>Income Path</h3></div><div id="incomePathList" class="income-path"></div></section>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

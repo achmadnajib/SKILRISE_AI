@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Misi Harian - SkillRise AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-orbs">
+  <div class="dashboard-layout">
+    <aside class="sidebar glassy">
+      <div class="brand brand-side"><div class="brand-icon">✦</div><div><h1>SkillRise AI</h1><p>Daily mission</p></div></div>
+      <nav class="side-nav"></nav>
+    </aside>
+    <main class="main-area">
+      <section class="page-head glassy">
+        <div><p class="mini-badge">Daily Growth Mission</p><h2 id="missionTitle">Misi Harian</h2><p id="missionGoal"></p></div>
+        <button class="primary-btn pop-btn" id="completeMissionBtn">Tandai Misi Selesai</button>
+      </section>
+      <section class="mission-layout">
+        <article class="content-card glassy mission-main" id="missionDetail"></article>
+        <aside class="content-card glassy mission-side">
+          <div class="section-head"><h3>Checklist</h3></div>
+          <div id="missionChecklist"></div>
+          <div class="divider"></div>
+          <div class="section-head"><h3>Reward Hari Ini</h3></div>
+          <div id="missionReward"></div>
+        </aside>
+      </section>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

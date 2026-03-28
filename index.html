@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SkillRise AI - Mulai Perjalananmu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-orbs">
+  <div class="app-shell">
+    <header class="topbar glassy compact">
+      <div class="brand">
+        <div class="brand-icon">✦</div>
+        <div>
+          <h1>SkillRise AI</h1>
+          <p>AI mentor yang menuntun sampai menghasilkan</p>
+        </div>
+      </div>
+    </header>
+
+    <main class="hero-grid">
+      <section class="hero-card glassy float-card">
+        <span class="mini-badge">AI Career Growth App</span>
+        <h2>Bukan cuma belajar.<br><span class="text-gradient">AI menuntun langkahmu</span> sampai punya skill & penghasilan.</h2>
+        <p class="lead">Pilih role di awal, tentukan target penghasilan, lalu AI membuka materi sedikit demi sedikit. User tidak tahu materi berikutnya sebelum misi hari ini selesai.</p>
+
+        <div class="hero-points">
+          <div class="point-card"><strong>AI Mentor</strong><span>Bisa diajak ngobrol</span></div>
+          <div class="point-card"><strong>Hidden Mission Flow</strong><span>Materi berikutnya dikunci</span></div>
+          <div class="point-card"><strong>Income Target</strong><span>Belajar sampai menghasilkan</span></div>
+        </div>
+
+        <form id="onboardingForm" class="onboarding-form glassy inner-panel">
+          <div class="field-grid two">
+            <label><span>Nama Kamu</span><input type="text" id="name" placeholder="Contoh: Kak Suparto" required /></label>
+            <label><span>Target utama</span><select id="goal"><option value="Freelance">Freelance</option><option value="Skill kerja">Skill kerja</option><option value="Usaha online">Usaha online</option><option value="Content creator">Content creator</option></select></label>
+          </div>
+          <div class="field-grid two">
+            <label><span>Waktu belajar per hari</span><select id="studyTime"><option value="15 menit">15 menit</option><option value="30 menit" selected>30 menit</option><option value="60 menit">60 menit</option><option value="90 menit">90 menit</option></select></label>
+            <label><span>Gaya belajar</span><select id="style"><option value="Visual">Visual</option><option value="Praktik langsung" selected>Praktik langsung</option><option value="Video">Video</option><option value="Step by step">Step by step</option></select></label>
+          </div>
+          <div class="field-grid two">
+            <label><span>Minat utama</span><div class="chip-group selectable" id="interestGroup"><button type="button" class="chip active" data-value="Video Editing">Video Editing</button><button type="button" class="chip" data-value="Content">Content</button><button type="button" class="chip" data-value="Design">Design</button><button type="button" class="chip" data-value="Coding">Coding</button><button type="button" class="chip" data-value="Jualan Online">Jualan Online</button></div></label>
+            <label><span>Target penghasilan awal</span><input type="text" id="targetIncome" value="1000000" placeholder="Contoh: 1000000" /></label>
+          </div>
+          <button class="primary-btn pop-btn" type="submit">Mulai & Buka Rekomendasi AI</button>
+        </form>
+      </section>
+
+      <section class="side-preview">
+        <div class="preview-stack">
+          <div class="preview-card glassy floating-1">
+            <p class="tiny-title">Sistem pintar</p>
+            <h3>AI membuka materi bertahap</h3>
+            <ul class="clean-list"><li>Modul singkat</li><li>Video YouTube relevan</li><li>Link konten analisa</li><li>Saran AI berdasarkan progres</li></ul>
+          </div>
+          <div class="preview-card glassy floating-2">
+            <p class="tiny-title">Target income</p>
+            <div class="meter-block"><div class="meter-head"><span>Progress income</span><strong>0%</strong></div><div class="meter"><i style="width:0%"></i></div></div>
+            <div class="mini-stats"><div><strong>AI</strong><span>Mentor aktif</span></div><div><strong>Role</strong><span>Personal</span></div><div><strong>Flow</strong><span>Tidak random</span></div></div>
+          </div>
+          <div class="preview-card glassy floating-3">
+            <p class="tiny-title">AI Mentor</p>
+            <p class="chat-bubble">Aku tidak hanya memberi tugas. Aku arahkan kamu belajar, analisa, praktik, dan menyiapkan jalur penghasilan yang cocok untukmu.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
